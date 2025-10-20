@@ -1,18 +1,16 @@
-# Email Spam Classifier
+# sms Spam Classifier
 
 ## Overview
-The Email Spam Classifier is a Flask-based web application designed to predict whether an email is spam or not using a machine learning model trained on text data.
+The Sms Spam Classifier is a Flask-based web application designed to predict whether an sms is spam or not using a machine learning model trained on text data.
 
-## Deployment
-The application is deployed on Render and can be accessed here:
-[Email Spam Classifier](https://email-spaam-classifier.onrender.com)
+
 
 ## Project Structure
 ```
 ├── app.py                # Main Flask application
 ├── classifier            # Contains prediction logic
 │   ├── __init__.py
-│   ├── predict.py        # Function to classify email text
+│   ├── predict.py        # Function to classify sms text
 ├── templates             # HTML templates for UI
 │   ├── index.html
 ├── model.pkl             # Pre-trained ML model
@@ -40,7 +38,7 @@ Ensure you have the following installed:
    ```
 2. Navigate to the project directory:
    ```sh
-   cd email-spam-classifier
+   cd sms-spam-classifier
    ```
 3. Install required dependencies:
    ```sh
@@ -53,16 +51,16 @@ Ensure you have the following installed:
 5. Open `http://127.0.0.1:5000/` in your browser to access the application.
 
 ## Usage Instructions
-- Enter an email text in the provided input box.
+- Enter an sms text in the provided input box.
 - Click the "Predict" button.
-- The application will classify the email as either "Spam" or "Not Spam."
+- The application will classify the sms as either "Spam" or "Not Spam."
 
 ## API Reference
 ### Endpoint: `POST /predict`
 #### Request:
 ```json
 {
-  "email_text": "Win a free iPhone now! Click here to claim."
+  "sms_text": "Win a free iPhone now! Click here to claim."
 }
 ```
 #### Response:
